@@ -1,4 +1,5 @@
 # User-Group-Configuration-in-Linux
+Финальное задание курса [Права и пользователи в Linux](https://stepik.org/course/229493/syllabus)  
 ## 1. Подготовка окружения
 Ubuntu 24.04 LTS  
 `multipass start vm1`  
